@@ -36,10 +36,10 @@ Estudante de Engenharia de Software (UNASP) focado em **Computação em Nuvem (A
 
 ### 🚀 Projetos & Laboratórios em Destaque
 
-- 🌐 **Deploy e Gerenciamento de Servidor Web na AWS (EC2)** ![Em breve](https://img.shields.io/badge/repo-em_breve-E5A93C?style=flat-square&labelColor=1D1135)  
+- 🌐 **Deploy e Gerenciamento de Servidor Web na AWS (EC2)** - [ver registro no LinkedIn] (https://www.linkedin.com/feed/update/urn:li:activity:7538256484971933696/)(https://img.shields.io/badge/repo-em_breve-E5A93C?style=flat-square&labelColor=1D1135)  
   Provisionamento de instância `t3.micro` com Apache via user data, configuração de Security Group, CloudWatch e redimensionamento de volume EBS.
 
-- 🛰️ **Arquitetura de Rede Isolada na AWS (Amazon VPC)** ![Em breve](https://img.shields.io/badge/repo-em_breve-E5A93C?style=flat-square&labelColor=1D1135)  
+- 🛰️ **Arquitetura de Rede Isolada na AWS (Amazon VPC)** - [ver registro no LinkedIn] (https://www.linkedin.com/feed/update/urn:li:activity:7539045440143499264/)(https://img.shields.io/badge/repo-em_breve-E5A93C?style=flat-square&labelColor=1D1135)  
   Projeto de rede isolada do zero, sub-redes públicas/privadas, Route Tables, Internet Gateway, Security Groups e validação de instância EC2.
 
 ---
