@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="banner.jpg" alt="Jonathan da Silva Moreira - Banner" width="100%">
+  <img src="https://github.com/user-attachments/assets/54289307-3e97-4472-a2ff-84760d8c33ec">
 </div>
-
 <br>
 
 ## 👋 Olá, sou o Jonathan!
@@ -23,7 +22,7 @@ Estudante de Engenharia de Software (UNASP) focado em **Computação em Nuvem (A
 <div align="left">
   <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazon-ec2&logoColor=white" alt="EC2" />
-  <img src="https://img.shields.io/badge/Amazon_VPC-FF9900?style=for-the-badge&style=for-the-badge&logo=amazon-aws&logoColor=white" alt="VPC" />
+  <img src="https://img.shields.io/badge/Amazon_VPC-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="VPC" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
